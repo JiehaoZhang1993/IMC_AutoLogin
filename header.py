@@ -2,14 +2,14 @@
 # -*- coding: utf-8 -*-
 
 
-get_url = "http://202.117.80.138:8080/portal/templatePage/20140225230636305/login_custom.jsp"
+get_url = "http://202.127.146.192:8080/portal/templatePage/20201009160516663/login_custom.jsp"
 post_url = "http://202.117.80.138:8080/portal/pws?t=li"
 
 url = 'http://self.nwpu.edu.cn:8080/selfservice/module/scgroup/web/login_judge.jsf'
 code_url = 'http://self.nwpu.edu.cn:8080/selfservice/common/web/verifycode.jsp'
 
 get_header = {
-        "Host" : "202.117.80.138:8080",
+        "Host" : "202.127.146.192:8080",
         "Cache-Control" : "max-age=0",
         "Upgrade-Insecure-Requests" : "1",
         "User-Agent" : "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.12; rv:49.0) Gecko/20100101 Firefox/49.0",
@@ -22,7 +22,7 @@ get_header = {
            }
 
 post_header = {
-        "Host" : "202.117.80.138:8080",
+        "Host" : "202.127.146.192:8080",
         "User-Agent" : "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.12; rv:49.0) Gecko/20100101 Firefox/49.0",
         "Accept" : "text/plain, */*; q=0.01",
         "Accept-Language" : "zh-CN,zh;q=0.8,en-US;q=0.5,en;q=0.3",

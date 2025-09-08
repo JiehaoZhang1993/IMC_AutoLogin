@@ -1,0 +1,14 @@
+# IMC自动登录服务依赖包
+
+# 核心依赖
+requests>=2.25.1
+configparser>=5.0.0
+
+# Windows服务支持
+pywin32>=227
+
+# 日志和路径处理 (Python 3.4+内置pathlib)
+# 无需额外安装
+
+# 开发和调试工具（可选）
+# colorama>=0.4.4  # 彩色输出支持
